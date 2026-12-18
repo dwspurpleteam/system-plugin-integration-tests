@@ -1,0 +1,344 @@
+{
+  "status": "PASS",
+  "profile": "smoke",
+  "test_run_id": "d29c33d9fa9f",
+  "started_at": "2026-12-18T08:49:56.609423+00:00",
+  "calls": 2,
+  "expected_calls": 2,
+  "events": 10,
+  "failed_calls": 0,
+  "gates": {
+    "all_calls_completed": true,
+    "all_calls_without_errors": true,
+    "expected_event_count": true,
+    "activation_and_tracking": true,
+    "final_attendance_state": true,
+    "p95_webhook_latency": true,
+    "p99_webhook_latency": true
+  },
+  "thresholds": {
+    "p95_webhook_ms": 500,
+    "p99_webhook_ms": 2000
+  },
+  "metrics": {
+    "webhook_latency_ms": {
+      "count": 10,
+      "avg": 4.68,
+      "p50": 2.99,
+      "p95": 16.88,
+      "p99": 16.88
+    }
+  },
+  "results": [
+    {
+      "call_id": "RM_LOAD_d29c33d9fa9f_00000",
+      "activation_id": "438b9b6f-8374-4aaf-9879-208ea2c2f870",
+      "participants": [
+        "load-d29c33d9fa9f-00000-000",
+        "load-d29c33d9fa9f-00000-001"
+      ],
+      "activation_observation": null,
+      "events": [
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 16.88,
+          "event": "participant_joined",
+          "event_id": "d29c33d9fa9f-0-1",
+          "participant_id": "load-d29c33d9fa9f-00000-000"
+        },
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 3.01,
+          "event": "participant_joined",
+          "event_id": "d29c33d9fa9f-0-2",
+          "participant_id": "load-d29c33d9fa9f-00000-001"
+        },
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 2.3,
+          "event": "participant_left",
+          "event_id": "d29c33d9fa9f-0-3",
+          "participant_id": "load-d29c33d9fa9f-00000-000"
+        },
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 3.45,
+          "event": "participant_left",
+          "event_id": "d29c33d9fa9f-0-4",
+          "participant_id": "load-d29c33d9fa9f-00000-001"
+        },
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 3.95,
+          "event": "room_finished",
+          "event_id": "d29c33d9fa9f-0-5",
+          "participant_id": ""
+        }
+      ],
+      "activation": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 5.42,
+        "body": {
+          "activationId": "438b9b6f-8374-4aaf-9879-208ea2c2f870",
+          "callId": "RM_LOAD_d29c33d9fa9f_00000",
+          "pluginId": "attendance",
+          "requestedVersion": "1.0.2",
+          "requestedRegistryId": "local",
+          "requestedBy": "integration-load-d29c33d9fa9f",
+          "pluginVersion": "1.0.2",
+          "registryId": "local",
+          "state": "ACTIVE",
+          "stateChangedAt": "2026-12-18T08:49:54.969445Z",
+          "failureCode": null
+        }
+      },
+      "tracking": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 3.39,
+        "body": {
+          "callId": "RM_LOAD_d29c33d9fa9f_00000",
+          "source": "streamapi",
+          "status": "TRACKING",
+          "statusMessage": null,
+          "trackingSince": "2026-12-18T08:49:54.954284693Z",
+          "endedAt": null,
+          "stoppedAt": null,
+          "gaps": [],
+          "serverTime": "2026-12-18T08:49:55.017424826Z",
+          "present": [],
+          "left": [],
+          "persistencePending": false
+        }
+      },
+      "final_state": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 3.04,
+        "body": {
+          "callId": "RM_LOAD_d29c33d9fa9f_00000",
+          "source": "streamapi",
+          "status": "ENDED",
+          "statusMessage": null,
+          "trackingSince": "2026-12-18T08:49:54.954284693Z",
+          "endedAt": "2026-12-18T08:49:55Z",
+          "stoppedAt": "2026-12-18T08:49:55.456691667Z",
+          "gaps": [],
+          "serverTime": "2026-12-18T08:49:55.554998747Z",
+          "present": [],
+          "left": [
+            {
+              "participantId": "load-d29c33d9fa9f-00000-000",
+              "joinedAt": "2026-12-18T08:49:55Z",
+              "leftAt": "2026-12-18T08:49:55Z"
+            },
+            {
+              "participantId": "load-d29c33d9fa9f-00000-001",
+              "joinedAt": "2026-12-18T08:49:55Z",
+              "leftAt": "2026-12-18T08:49:55Z"
+            }
+          ],
+          "persistencePending": false
+        }
+      },
+      "deactivation": {
+        "ok": true,
+        "status": 202,
+        "latency_ms": 16.79,
+        "body": {
+          "activationId": "438b9b6f-8374-4aaf-9879-208ea2c2f870",
+          "pluginId": "attendance",
+          "success": false,
+          "deactivatedAt": null
+        }
+      },
+      "stopped": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 4.06,
+        "body": {
+          "activationId": "438b9b6f-8374-4aaf-9879-208ea2c2f870",
+          "callId": "RM_LOAD_d29c33d9fa9f_00000",
+          "pluginId": "attendance",
+          "requestedVersion": "1.0.2",
+          "requestedRegistryId": "local",
+          "requestedBy": "integration-load-d29c33d9fa9f",
+          "pluginVersion": "1.0.2",
+          "registryId": "local",
+          "state": "STOPPED",
+          "stateChangedAt": "2026-12-18T08:49:56.405060Z",
+          "failureCode": null
+        }
+      },
+      "errors": [],
+      "duration_ms": 2919.28
+    },
+    {
+      "call_id": "RM_LOAD_d29c33d9fa9f_00001",
+      "activation_id": "22ac6402-10d8-4b27-8920-927ac0b5f38a",
+      "participants": [
+        "load-d29c33d9fa9f-00001-000",
+        "load-d29c33d9fa9f-00001-001"
+      ],
+      "activation_observation": null,
+      "events": [
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 2.26,
+          "event": "participant_joined",
+          "event_id": "d29c33d9fa9f-1-1",
+          "participant_id": "load-d29c33d9fa9f-00001-000"
+        },
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 2.82,
+          "event": "participant_joined",
+          "event_id": "d29c33d9fa9f-1-2",
+          "participant_id": "load-d29c33d9fa9f-00001-001"
+        },
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 2.21,
+          "event": "participant_left",
+          "event_id": "d29c33d9fa9f-1-3",
+          "participant_id": "load-d29c33d9fa9f-00001-000"
+        },
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 2.99,
+          "event": "participant_left",
+          "event_id": "d29c33d9fa9f-1-4",
+          "participant_id": "load-d29c33d9fa9f-00001-001"
+        },
+        {
+          "ok": true,
+          "status": 204,
+          "latency_ms": 6.93,
+          "event": "room_finished",
+          "event_id": "d29c33d9fa9f-1-5",
+          "participant_id": ""
+        }
+      ],
+      "activation": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 4.08,
+        "body": {
+          "activationId": "22ac6402-10d8-4b27-8920-927ac0b5f38a",
+          "callId": "RM_LOAD_d29c33d9fa9f_00001",
+          "pluginId": "attendance",
+          "requestedVersion": "1.0.2",
+          "requestedRegistryId": "local",
+          "requestedBy": "integration-load-d29c33d9fa9f",
+          "pluginVersion": "1.0.2",
+          "registryId": "local",
+          "state": "ACTIVE",
+          "stateChangedAt": "2026-12-18T08:49:54.969039Z",
+          "failureCode": null
+        }
+      },
+      "tracking": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 1.94,
+        "body": {
+          "callId": "RM_LOAD_d29c33d9fa9f_00001",
+          "source": "streamapi",
+          "status": "TRACKING",
+          "statusMessage": null,
+          "trackingSince": "2026-12-18T08:49:54.954498057Z",
+          "endedAt": null,
+          "stoppedAt": null,
+          "gaps": [],
+          "serverTime": "2026-12-18T08:49:55.059443204Z",
+          "present": [],
+          "left": [],
+          "persistencePending": false
+        }
+      },
+      "final_state": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 2.16,
+        "body": {
+          "callId": "RM_LOAD_d29c33d9fa9f_00001",
+          "source": "streamapi",
+          "status": "ENDED",
+          "statusMessage": null,
+          "trackingSince": "2026-12-18T08:49:54.954498057Z",
+          "endedAt": "2026-12-18T08:49:55Z",
+          "stoppedAt": "2026-12-18T08:49:55.481360753Z",
+          "gaps": [],
+          "serverTime": "2026-12-18T08:49:55.584363931Z",
+          "present": [],
+          "left": [
+            {
+              "participantId": "load-d29c33d9fa9f-00001-000",
+              "joinedAt": "2026-12-18T08:49:55Z",
+              "leftAt": "2026-12-18T08:49:55Z"
+            },
+            {
+              "participantId": "load-d29c33d9fa9f-00001-001",
+              "joinedAt": "2026-12-18T08:49:55Z",
+              "leftAt": "2026-12-18T08:49:55Z"
+            }
+          ],
+          "persistencePending": false
+        }
+      },
+      "deactivation": {
+        "ok": true,
+        "status": 202,
+        "latency_ms": 9.37,
+        "body": {
+          "activationId": "22ac6402-10d8-4b27-8920-927ac0b5f38a",
+          "pluginId": "attendance",
+          "success": false,
+          "deactivatedAt": null
+        }
+      },
+      "stopped": {
+        "ok": true,
+        "status": 200,
+        "latency_ms": 3.7,
+        "body": {
+          "activationId": "22ac6402-10d8-4b27-8920-927ac0b5f38a",
+          "callId": "RM_LOAD_d29c33d9fa9f_00001",
+          "pluginId": "attendance",
+          "requestedVersion": "1.0.2",
+          "requestedRegistryId": "local",
+          "requestedBy": "integration-load-d29c33d9fa9f",
+          "pluginVersion": "1.0.2",
+          "registryId": "local",
+          "state": "STOPPED",
+          "stateChangedAt": "2026-12-18T08:49:56.403801Z",
+          "failureCode": null
+        }
+      },
+      "errors": [],
+      "duration_ms": 2726.53
+    }
+  ],
+  "workers": 2,
+  "expected_events": 10,
+  "activation_timeout_seconds": 15.0,
+  "activation_observation_window_seconds": 60,
+  "activation_observation_summary": {
+    "observed_calls": 0,
+    "active_after_timeout": 0,
+    "failed_after_timeout": 0,
+    "no_terminal_state_observed": 0,
+    "min_seconds_after_timeout": null,
+    "max_seconds_after_timeout": null
+  }
+}

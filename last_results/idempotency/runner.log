@@ -1,0 +1,21 @@
+Production-проверки пройдены; профиль=idempotency, доступная память=1184676 KiB
+profile=idempotency calls=50 workers=10 run=6f5638e3485d
+completed=5/50
+completed=10/50
+completed=15/50
+completed=20/50
+completed=25/50
+completed=30/50
+completed=35/50
+completed=40/50
+completed=45/50
+completed=50/50
+status=PASS report=reports/latest.json
+Состояние контейнеров после запуска:
+/vareonix-prod-calls-pluginmanager-2dfb5a9c4412-pluginmanager-1 running=true restart=0 oom=false health=healthy
+/vareonix-prod-calls-attendance-6899ff1492cd-attendance-1 running=true restart=0 oom=false health=healthy
+/vareonix-prod-calls-streamapi-1bf4d5fcf3d6-streamapi-2 running=true restart=0 oom=false health=healthy
+/vareonix-prod-calls-streamapi-1bf4d5fcf3d6-streamapi-1 running=true restart=0 oom=false health=healthy
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       2.6Gi       466Mi        14Mi       955Mi       1.1Gi
+Swap:          1.9Gi       1.0Gi       847Mi

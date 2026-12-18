@@ -1,0 +1,21 @@
+Production-проверки пройдены; профиль=burst_20, доступная память=1007528 KiB
+profile=burst_20 calls=300 workers=20 run=e441c6411243
+completed=30/300
+completed=60/300
+completed=90/300
+completed=120/300
+completed=150/300
+completed=180/300
+completed=210/300
+completed=240/300
+completed=270/300
+completed=300/300
+status=FAIL report=reports/latest.json
+Состояние контейнеров после запуска:
+/vareonix-prod-calls-pluginmanager-2dfb5a9c4412-pluginmanager-1 running=true restart=0 oom=false health=healthy
+/vareonix-prod-calls-attendance-6899ff1492cd-attendance-1 running=true restart=0 oom=false health=healthy
+/vareonix-prod-calls-streamapi-1bf4d5fcf3d6-streamapi-2 running=true restart=0 oom=false health=healthy
+/vareonix-prod-calls-streamapi-1bf4d5fcf3d6-streamapi-1 running=true restart=0 oom=false health=healthy
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       2.7Gi       411Mi        18Mi       891Mi       1.0Gi
+Swap:          1.9Gi       1.0Gi       847Mi

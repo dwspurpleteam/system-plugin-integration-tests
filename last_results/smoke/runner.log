@@ -1,0 +1,13 @@
+Production-проверки пройдены; профиль=smoke, доступная память=1348364 KiB
+profile=smoke calls=2 workers=2 run=d29c33d9fa9f
+completed=1/2
+completed=2/2
+status=PASS report=reports/latest.json
+Состояние контейнеров после запуска:
+/vareonix-prod-calls-pluginmanager-2dfb5a9c4412-pluginmanager-1 running=true restart=0 oom=false health=healthy
+/vareonix-prod-calls-attendance-6899ff1492cd-attendance-1 running=true restart=0 oom=false health=healthy
+/vareonix-prod-calls-streamapi-1bf4d5fcf3d6-streamapi-2 running=true restart=0 oom=false health=healthy
+/vareonix-prod-calls-streamapi-1bf4d5fcf3d6-streamapi-1 running=true restart=0 oom=false health=healthy
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       2.5Gi       435Mi        11Mi       1.1Gi       1.2Gi
+Swap:          1.9Gi       1.1Gi       808Mi

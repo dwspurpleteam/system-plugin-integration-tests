@@ -1,0 +1,55 @@
+{
+  "profiles": {
+    "smoke": {
+      "calls": 2,
+      "participants_per_call": 2,
+      "workers": 2,
+      "delay_ms": 100,
+      "thresholds": { "p95_webhook_ms": 500, "p99_webhook_ms": 2000 }
+    },
+    "load": {
+      "calls": 100,
+      "participants_per_call": 5,
+      "workers": 20,
+      "delay_ms": 50,
+      "thresholds": { "p95_webhook_ms": 500, "p99_webhook_ms": 2000 }
+    },
+    "burst": {
+      "calls": 300,
+      "participants_per_call": 5,
+      "workers": 50,
+      "delay_ms": 0,
+      "thresholds": { "p95_webhook_ms": 1000, "p99_webhook_ms": 3000 }
+    },
+    "burst_20": {
+      "calls": 300,
+      "participants_per_call": 5,
+      "workers": 20,
+      "delay_ms": 0,
+      "thresholds": { "p95_webhook_ms": 1000, "p99_webhook_ms": 3000 }
+    },
+    "soak": {
+      "calls": 200,
+      "participants_per_call": 5,
+      "workers": 20,
+      "delay_ms": 1000,
+      "thresholds": { "p95_webhook_ms": 500, "p99_webhook_ms": 2000 }
+    },
+    "idempotency": {
+      "calls": 50,
+      "participants_per_call": 2,
+      "workers": 10,
+      "delay_ms": 50,
+      "duplicate_first_join": true,
+      "thresholds": { "p95_webhook_ms": 500, "p99_webhook_ms": 2000 }
+    },
+    "out_of_order": {
+      "calls": 50,
+      "participants_per_call": 2,
+      "workers": 10,
+      "delay_ms": 50,
+      "mode": "out_of_order",
+      "thresholds": { "p95_webhook_ms": 500, "p99_webhook_ms": 2000 }
+    }
+  }
+}
